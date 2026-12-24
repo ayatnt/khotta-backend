@@ -1,6 +1,5 @@
 # استخدام صورة PHP 8.2 الخفيفة المبنية على Alpine Linux
-FROM php:8.2-fpm-alpine
-
+FROM php:8.3-fpm-alpine
 # تثبيت الحزم والمتطلبات الأساسية ومحرك Nginx
 RUN apk add --no-cache \
     nginx \
